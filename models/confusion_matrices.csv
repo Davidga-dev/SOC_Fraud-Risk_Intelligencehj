@@ -1,0 +1,4 @@
+model,tn,fp,fn,tp
+random_forest,1787,14,198,1
+isolation_forest,1231,570,109,90
+xgboost,1799,2,199,0
