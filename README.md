@@ -2,6 +2,9 @@
 
 Demo of a project designed for fraud teams in banks, fintechs, AML units, and financial crime investigation departments.
 
+<img width="2542" height="1295" alt="111202" src="https://github.com/user-attachments/assets/7552ac3a-d6e1-4445-87ef-c7387109e378" />
+
+
 ## What This Platform Demonstrates
 
 - Fraud detection and suspicious transaction monitoring.
@@ -155,7 +158,7 @@ python run_pipeline.py
 2. Launch dashboard:
 
 ```bash
-streamlit run app/frontend/dashboard.py
+python -m streamlit run app/frontend/dashboard.py
 ```
 
 3. Launch real-time scoring API:
