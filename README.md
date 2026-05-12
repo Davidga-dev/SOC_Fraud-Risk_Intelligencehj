@@ -1,6 +1,6 @@
 # AI Fraud Detection & Risk Intelligence Platform
 
-Professional portfolio project designed for fraud teams in banks, fintechs, AML units, and financial crime investigation departments.
+Demo of a project designed for fraud teams in banks, fintechs, AML units, and financial crime investigation departments.
 
 ## What This Platform Demonstrates
 
@@ -194,39 +194,6 @@ Windows troubleshooting:
 5. Train ensemble models.
 6. Generate unified risk score and tier.
 7. Trigger visual alerts for high-risk activity.
-
-## LinkedIn Portfolio Copy
-
-### Professional Headline
-`Senior Fraud Analytics | Financial Crime Intelligence | AI/ML Risk Engineering`
-
-### Project Description (Ready to Post)
-
-Built an **AI Fraud Detection & Risk Intelligence Platform** that simulates how modern banks and fintechs detect suspicious activity in near real-time.  
-The solution combines **machine learning (Random Forest, XGBoost, Isolation Forest)**, **behavioral analytics**, **graph-based entity intelligence**, and a **risk scoring engine** to identify fraudulent transactions and prioritize investigations.
-
-Key capabilities include anomaly detection, velocity checks, geolocation risk profiling, suspicious device/IP patterns, and SOC-style automated alerting via an interactive dashboard.
-
-### Skills Demonstrated
-
-- Fraud Detection
-- Financial Crime Investigation
-- AML Monitoring
-- Risk Intelligence
-- Behavioral Analytics
-- Machine Learning for Fraud
-- Python Data Engineering
-- Streamlit / Plotly Visualization
-- Network Analysis (NetworkX)
-
-### Suggested Screenshot/Demo Set
-
-- Executive KPI overview in dark mode
-- High-risk alert queue table
-- Global geolocation risk heatmap
-- Transaction velocity + anomaly trend
-- Suspicious entity network/hub nodes
-- Real-time alert feed simulation
 
 ## Future Enhancements
 
